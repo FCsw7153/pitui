@@ -1,5 +1,5 @@
 {
-  "name": "@liangmao/pi-newtui",
+  "name": "@fcsw/pi-newtui",
   "version": "0.1.0",
   "description": "A parity-first Pi TUI patch that runs native Pi interactive mode and changes only the message viewport UI.",
   "type": "module",
