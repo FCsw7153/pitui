@@ -1,0 +1,50 @@
+{
+  "name": "@liangmao/pi-newtui",
+  "version": "0.1.0",
+  "description": "A parity-first Pi TUI patch that runs native Pi interactive mode and changes only the message viewport UI.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/FCsw7153/pitui.git"
+  },
+  "homepage": "https://github.com/FCsw7153/pitui#readme",
+  "bugs": {
+    "url": "https://github.com/FCsw7153/pitui/issues"
+  },
+  "bin": {
+    "pi-newtui": "./dist/main.js",
+    "pitui": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/main.ts",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "0.79.4",
+    "@earendil-works/pi-tui": "0.79.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": [
+    "dist",
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "pi",
+    "tui",
+    "coding-agent",
+    "terminal"
+  ],
+  "license": "MIT"
+}
